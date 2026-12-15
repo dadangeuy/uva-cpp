@@ -125,3 +125,7 @@ CTestTestfile.cmake
 _deps
 CMakeUserPresets.json
 
+# Rizaldi
+build
+.idea
+cmake-build-debug
